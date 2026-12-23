@@ -1,0 +1,7 @@
+partner_id,partner,region,is_us,doors,launch_week
+BBY,Best Buy,North America,True,650,2025-06-07
+DKS,DICK'S,North America,True,700,2025-06-07
+AMU,Amazon US,North America,True,,2025-06-07
+AUK,Amazon UK,UK,False,,2025-06-07
+CBL,Coolblue,EU,False,20,2026-06-20
+VMG,Virgin Megastore,Middle East,False,40,2025-06-07
